@@ -2,4 +2,4 @@ Welcome to the -kinci-Ana-Klas-r wiki!
 
 Hello World!
 
-![](https://drive.google.com/file/d/15QDL4kpQrPX705-wfEXC_WEZbBxKnhln/view?usp=sharing)
+![Açıklama buraya](https://drive.google.com/uc?export=view&id=15QDL4kpQrPX705-wfEXC_WEZbBxKnhln)
